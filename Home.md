@@ -17,7 +17,8 @@ Christopher Chellakudam :
 <br>
 Markus Hirsch :
 <br>
-Mohamad Day :Faq View & Wiki
+Mohamad Day :FAQ View & Wiki
 <br>
 Paula-Elena Gheorghe: 
+<br>
 Riccardo Teti :
