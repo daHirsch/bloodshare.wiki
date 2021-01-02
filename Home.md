@@ -22,3 +22,9 @@ Mohamad Day :FAQ View & Wiki
 Paula-Elena Gheorghe: 
 <br>
 Riccardo Teti :
+
+##Kanban Table 
+wir haben eine Kanban Tabele mit 3 Spalten (TODO,In Progress,Done) unter Project erstellt wo wir zunächst die Arbeitspakete in TODO eingetragen haben und bestimmt haben wer für was zuständig ist.
+<br>
+jeder der mit seine Arbeitpaket beginnt zieht das Paket in den Bereich(In progress) und wenn es fertig ist in den Bereich (Done) 
+   
