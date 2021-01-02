@@ -12,7 +12,7 @@ Blutspender werden über unsere Wep-App benachrechtigt wenn ihre Blutgruppe gefr
 die Mitarbeiter von AKH können mit Hilfe unserer Wep-App die reservierten Termine sehen und die Blutspender Benachrichtigen wenn eine Blutgruppe gefragt  wird.
 Wir und Das AKH erwarten, dass unsere App die bestehenden Probleme und vor allem das Problem der Blutknappheit am AKH Lösen kann.   
   
-## Unser Team und die Verteilung der Aufgaben 
+## Unser Team und die Aufteilung der Aufgaben 
 Christopher Chellakudam :
 <br>
 Markus Hirsch :
