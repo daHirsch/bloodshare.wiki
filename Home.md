@@ -14,7 +14,10 @@ Wir und Das AKH erwarten, dass unsere App die bestehenden Probleme und vor allem
   
 ## Unser Team und die Verteilung der Aufgaben 
 Christopher Chellakudam :
+<br>
 Markus Hirsch :
+<br>
 Mohamad Day :Faq View & Wiki
+<br>
 Paula-Elena Gheorghe: 
 Riccardo Teti :
