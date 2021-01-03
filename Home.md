@@ -15,9 +15,9 @@ Wir und Das AKH erwarten, dass unsere App die bestehenden Probleme und vor allem
 ## Unser Team und die Aufteilung der Aufgaben 
 Christopher Chellakudam :
 <br>
-Markus Hirsch :
+Markus Hirsch : Willkommen-View, Terminauswahl-View, Persönliche-Daten-View
 <br>
-Mohamad Day :FAQ View & Wiki
+Mohamad Day :FAQ-View & Wiki
 <br>
 Paula-Elena Gheorghe: 
 <br>
