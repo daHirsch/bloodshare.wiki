@@ -17,7 +17,7 @@ Christopher Chellakudam :
 <br>
 Markus Hirsch : Willkommen-View, Terminauswahl-View, Persönliche-Daten-View
 <br>
-Mohamad Day :FAQ-View & Wiki
+Mohamad Day :FAQ-View, Wiki & contributing
 <br>
 Paula-Elena Gheorghe: Spenden Intervall Plan-View, Historie-View, Verschiedene Issues und Korrekturen
 <br>
