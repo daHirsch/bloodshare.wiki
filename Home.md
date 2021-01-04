@@ -19,7 +19,7 @@ Markus Hirsch : Willkommen-View, Terminauswahl-View, Persönliche-Daten-View
 <br>
 Mohamad Day :FAQ-View & Wiki
 <br>
-Paula-Elena Gheorghe: Verschiedene Issues, Korrekturen, Spenden Intervall Plan-View
+Paula-Elena Gheorghe: Spenden Intervall Plan-View, Historie-View, Verschiedene Issues und Korrekturen
 <br>
 Riccardo Teti :
 
