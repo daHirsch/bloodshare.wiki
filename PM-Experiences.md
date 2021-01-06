@@ -1,0 +1,23 @@
+
+Wie war deine Erfahrung mit:
+<ul>
+        <li> der Projektmanagementvereinbarungen,</li>
+        <li> dem Umgang mit Dokumentation über GitHub,</li>
+        <li> der Implementierung der tatsächlichen Änderungen für die Website </li>
+</ul>
+<br>
+
+deine Antwort:
+Mohamad:obwohl ich vorher keine Erfahrung mit Git hatte war es für mich einfach, zu lernen wie man mit Git am Projekt arbeiten kann.
+was ich noch hilfreich finde ist, dass alle Änderungen, die vorgenommen wurden dokumentiert und rückgängig gemacht werden können. 
+
+Wann war das Management von Problemen und Änderungen eine Unterstützung und wann war es ein Hindernis?
+
+deine Antwort:
+Mohamad:für mich war das immer eine sehr wichtige Unterstützung weil die Arbeit im Team ohne Organisation und mit fehlender Kommunikation sehr schwierig ist
+
+
+Hatten Sie das Gefühl, dass Ihr Team vom GitHub-Setup (Projekt-Wiki, Problemdefinition, Kanban) profitiert hat? Warum oder warum nicht?
+
+deine Antwort:
+Mohamad: ich glaube git hat uns die Arbeit sehr erleichtert Z.B: mit der kanaban_Tabelle hat man einen Überblick zu den erledigten Aufgaben und den offenen Aufgaben was die organisation sehr erleichtert hat.
