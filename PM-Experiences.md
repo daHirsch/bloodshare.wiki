@@ -11,7 +11,7 @@
 Mohamad: obwohl ich vorher keine Erfahrung mit Git hatte war es für mich einfach, zu lernen wie man mit Git am Projekt arbeiten kann.
 was ich noch hilfreich finde ist, dass alle Änderungen, die vorgenommen wurden dokumentiert und rückgängig gemacht werden können. 
 <br><br>
-marcus:
+markus:
 <br><br>
 paula:
 <br><br>
@@ -25,7 +25,7 @@ Christopher:
 ### deine Antwort:<br><br>
 Mohamad: für mich war das immer eine sehr wichtige Unterstützung weil die Arbeit im Team ohne Organisation und mit fehlender Kommunikation sehr schwierig ist.
 <br><br>
-marcus:
+markus:
 <br><br>
 paula:
 <br><br>
@@ -39,7 +39,7 @@ Christopher:
 ### deine Antwort:<br><br>
 Mohamad: ich glaube git hat uns die Arbeit sehr erleichtert Z.B: mit der kanaban_Tabelle hat man einen Überblick zu den erledigten Aufgaben und den offenen Aufgaben was die organisation sehr erleichtert hat.
 <br><br>
-marcus:
+markus:
 <br><br>
 paula:
 <br><br>
