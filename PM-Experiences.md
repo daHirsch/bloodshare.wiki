@@ -6,7 +6,7 @@
 </ul>
 <br></br>
 
-### deine Antwort:<br><br>
+br><br>
 Mohamad: obwohl ich vorher keine Erfahrung mit Git hatte war es für mich einfach, zu lernen wie man mit Git am Projekt arbeiten kann.
 was ich noch hilfreich finde ist, dass alle Änderungen, die vorgenommen wurden dokumentiert und rückgängig gemacht werden können. 
 <br><br>
@@ -24,7 +24,7 @@ gut ausspielten.
 
 ## Wann war das Management von Problemen und Änderungen eine Unterstützung und wann war es ein Hindernis?
 
-### deine Antwort:<br><br>
+<br><br>
 Mohamad: für mich war das immer eine sehr wichtige Unterstützung weil die Arbeit im Team ohne Organisation und mit fehlender Kommunikation sehr schwierig ist.
 <br><br>
 Markus: Durch die im Github integrierte Issue-Funktion konnten wir uns rechtzeitig auf Probleme bzw. Äderungsvorschläge hinweisen, im Team diskutieren und somit alle Deadlines inkl. Puffer einhalten.
@@ -39,7 +39,7 @@ und nebenbei noch den Überblick zu den Projektübergreifenden Themen zu haben.
 
 ## Hatten Sie das Gefühl, dass Ihr Team vom GitHub-Setup (Projekt-Wiki, Problemdefinition, Kanban) profitiert hat? Warum oder warum nicht?
 
-### deine Antwort:<br><br>
+<br><br>
 Mohamad: Ich glaube git hat uns die Arbeit sehr erleichtert Z.B: mit der kanaban_Tabelle hat man einen Überblick zu den erledigten Aufgaben und den offenen Aufgaben was die organisation sehr erleichtert hat.
 <br><br>
 Markus: Das Arbeiten mit der Issue Funktion und der Kanban Tabelle hat mir gut gefallen, da jedes Teammitglied wusste welche Aufgaben bereits erledigt sind und welche noch von wem abgearbeitet werden müssen. Durch das Benutzen der Issue Funktion konnten wir schnellstmöglich über Fehler diskutieren und diese beheben. Durch GIT haben wir uns in vielen Fällen das Benützen von anderen Projektmanagement-Applikationen erspart. 
