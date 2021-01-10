@@ -30,7 +30,10 @@ Paula: Die Kommunikation über Probleme und die Arbeit in einer Gruppe ist immer
 <br><br>
 Riccardo:
 <br><br>
-Christopher:
+Christopher: Die im Projektmanagement festgelegten Pflichten und Aufgaben wurden von uns als Team eingehalten.
+Da ich bereits Erfahrung im mit Git und GitHub habe, bin ich mit den meisten im Projekt verwendeten Features vertraut.
+Die Implementierung des Projektes verlief reibungslos, da wir die individuellen Stärken der einzelnen Mitglieder
+gut ausspielten.
 <br><br>
 
 ## Hatten Sie das Gefühl, dass Ihr Team vom GitHub-Setup (Projekt-Wiki, Problemdefinition, Kanban) profitiert hat? Warum oder warum nicht?
