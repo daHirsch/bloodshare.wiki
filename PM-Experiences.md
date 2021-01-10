@@ -10,7 +10,7 @@
 Mohamad: obwohl ich vorher keine Erfahrung mit Git hatte war es für mich einfach, zu lernen wie man mit Git am Projekt arbeiten kann.
 was ich noch hilfreich finde ist, dass alle Änderungen, die vorgenommen wurden dokumentiert und rückgängig gemacht werden können. 
 <br><br>
-Markus:
+Markus: Das Arbeiten mit Github war, bis auf kleine Schulprojekte, für mich absolutes Neuland. Aufgrund Teammeetings und Erfahrungsaustausch mit Gruppenmitgliedern hat uns Git ideal unterstütz Programmierfortschritte zu teilen, mit Problemen umzugehen und die Arbeit bestmöglich aufzuteilen.
 <br><br>
 Paula: Ich hatte noch keine Erfahrung mit GitHub, aber es war nicht schwer, die grundlegenden Konzepte in einem begrenzten Zeitraum zu erlernen. Ich werde es auch in zukünftigen Gruppenprojekten verwenden.
 <br><br>
@@ -27,7 +27,7 @@ gut ausspielten.
 ### deine Antwort:<br><br>
 Mohamad: für mich war das immer eine sehr wichtige Unterstützung weil die Arbeit im Team ohne Organisation und mit fehlender Kommunikation sehr schwierig ist.
 <br><br>
-Markus:
+Markus: Durch die im Github integrierte Issue-Funktion konnten wir uns rechtzeitig auf Probleme bzw. Äderungsvorschläge hinweisen, im Team diskutieren und somit alle Deadlines inkl. Puffer einhalten.
 <br><br>
 Paula: Die Kommunikation über Probleme und die Arbeit in einer Gruppe ist immer die bevorzugte Methode, um ein Gruppenprojekt abzuschließen.
 <br><br>
@@ -40,9 +40,9 @@ und nebenbei noch den Überblick zu den Projektübergreifenden Themen zu haben.
 ## Hatten Sie das Gefühl, dass Ihr Team vom GitHub-Setup (Projekt-Wiki, Problemdefinition, Kanban) profitiert hat? Warum oder warum nicht?
 
 ### deine Antwort:<br><br>
-Mohamad: ich glaube git hat uns die Arbeit sehr erleichtert Z.B: mit der kanaban_Tabelle hat man einen Überblick zu den erledigten Aufgaben und den offenen Aufgaben was die organisation sehr erleichtert hat.
+Mohamad: Ich glaube git hat uns die Arbeit sehr erleichtert Z.B: mit der kanaban_Tabelle hat man einen Überblick zu den erledigten Aufgaben und den offenen Aufgaben was die organisation sehr erleichtert hat.
 <br><br>
-Markus:
+Markus: Das Arbeiten mit der Issue Funktion und der Kanban Tabelle hat mir gut gefallen, da jedes Teammitglied wusste welche Aufgaben bereits erledigt sind und welche noch von wem abgearbeitet werden müssen. Durch das Benutzen der Issue Funktion konnten wir schnellstmöglich über Fehler diskutieren und diese beheben. Durch GIT haben wir uns in vielen Fällen das Benützen von anderen Projektmanagement-Applikationen erspart. 
 <br><br>
 Paula: Der GitHub-Setup waren hilfreich, insbesondere der "Issues"-Abschnitt, mit der wir schnell miteinander über verschiedene Korrekturen, Bugs, Verbesserungen usw. kommunizieren konnten.
 <br><br>
