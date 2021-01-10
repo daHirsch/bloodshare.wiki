@@ -11,7 +11,7 @@ Blutspender haben auch einen übersicht darüber, wann sie zuletzt Blut gespende
 Blutspender werden über unsere Wep-App benachrechtigt wenn ihre Blutgruppe gefragt ist.
 die Mitarbeiter von AKH können mit Hilfe unserer Wep-App die reservierten Termine sehen und die Blutspender Benachrichtigen wenn eine Blutgruppe gefragt  wird.
 Wir und Das AKH erwarten, dass unsere App die bestehenden Probleme und vor allem das Problem der Blutknappheit am AKH Lösen kann.   
-  
+
 ## Unser Team und die Aufteilung der Aufgaben 
 Christopher Chellakudam :
 <br>
@@ -21,10 +21,9 @@ Mohamad Day :FAQ-View, Wiki & contributing
 <br>
 Paula-Elena Gheorghe: Spenden Intervall Plan-View, Historie-View, Verschiedene Issues und Korrekturen
 <br>
-Riccardo Teti :
+Riccardo Teti: Landing-page, Spende-Tutorial(-page), Issues und diverse Hilfstaetigkeiten.
 
 ## Kanban Table 
 wir haben eine Kanban Tabele mit 3 Spalten (TODO,In Progress,Done) unter Project erstellt wo wir zunächst die Arbeitspakete in TODO eingetragen haben und bestimmt haben wer für was zuständig ist.
 <br>
-jeder der mit seine Arbeitpaket beginnt zieht das Paket in den Bereich(In progress) und wenn es fertig ist in den Bereich (Done) 
-   
+jeder der mit seine Arbeitpaket beginnt zieht das Paket in den Bereich(In progress) und wenn es fertig ist in den Bereich (Done)
