@@ -1,4 +1,3 @@
-
 ## Wie war deine Erfahrung mit:
 <ul>
         <li> der Projektmanagementvereinbarungen,</li>
@@ -11,9 +10,9 @@
 Mohamad: obwohl ich vorher keine Erfahrung mit Git hatte war es für mich einfach, zu lernen wie man mit Git am Projekt arbeiten kann.
 was ich noch hilfreich finde ist, dass alle Änderungen, die vorgenommen wurden dokumentiert und rückgängig gemacht werden können. 
 <br><br>
-markus:
+Markus:
 <br><br>
-paula:
+Paula: Ich hatte noch keine Erfahrung mit GitHub, aber es war nicht schwer, die grundlegenden Konzepte in einem begrenzten Zeitraum zu erlernen. Ich werde es auch in zukünftigen Gruppenprojekten verwenden.
 <br><br>
 Riccardo:
 <br><br>
@@ -25,9 +24,9 @@ Christopher:
 ### deine Antwort:<br><br>
 Mohamad: für mich war das immer eine sehr wichtige Unterstützung weil die Arbeit im Team ohne Organisation und mit fehlender Kommunikation sehr schwierig ist.
 <br><br>
-markus:
+Markus:
 <br><br>
-paula:
+Paula: Die Kommunikation über Probleme und die Arbeit in einer Gruppe ist immer die bevorzugte Methode, um ein Gruppenprojekt abzuschließen.
 <br><br>
 Riccardo:
 <br><br>
@@ -39,9 +38,9 @@ Christopher:
 ### deine Antwort:<br><br>
 Mohamad: ich glaube git hat uns die Arbeit sehr erleichtert Z.B: mit der kanaban_Tabelle hat man einen Überblick zu den erledigten Aufgaben und den offenen Aufgaben was die organisation sehr erleichtert hat.
 <br><br>
-markus:
+Markus:
 <br><br>
-paula:
+Paula: Der GitHub-Setup waren hilfreich, insbesondere der "Issues"-Abschnitt, mit der wir schnell miteinander über verschiedene Korrekturen, Bugs, Verbesserungen usw. kommunizieren konnten.
 <br><br>
 Riccardo:
 <br><br>
