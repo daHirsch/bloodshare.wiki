@@ -6,7 +6,7 @@
 </ul>
 <br></br>
 
-br><br>
+<br><br>
 Mohamad: obwohl ich vorher keine Erfahrung mit Git hatte war es für mich einfach, zu lernen wie man mit Git am Projekt arbeiten kann.
 was ich noch hilfreich finde ist, dass alle Änderungen, die vorgenommen wurden dokumentiert und rückgängig gemacht werden können. 
 <br><br>
