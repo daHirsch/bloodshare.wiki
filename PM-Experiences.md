@@ -16,7 +16,10 @@ Paula: Ich hatte noch keine Erfahrung mit GitHub, aber es war nicht schwer, die 
 <br><br>
 Riccardo:
 <br><br>
-Christopher: 
+Christopher: Die im Projektmanagement festgelegten Pflichten und Aufgaben wurden von uns als Team eingehalten.
+Da ich bereits Erfahrung mit Git und GitHub habe, bin ich mit den meisten der im Projekt verwendeten Features vertraut.
+Die Implementierung des Projektes verlief reibungslos, da wir die individuellen Stärken der einzelnen Mitglieder
+gut ausspielten.
 <br><br>
 
 ## Wann war das Management von Problemen und Änderungen eine Unterstützung und wann war es ein Hindernis?
@@ -30,7 +33,8 @@ Paula: Die Kommunikation über Probleme und die Arbeit in einer Gruppe ist immer
 <br><br>
 Riccardo:
 <br><br>
-Christopher: 
+Christopher: Das Verwenden von verschiedenen Tags bei den Issues hat mir geholfen, die wichtigsten und relevantesten Daten bezüglich meinem Tätigkeitsbereichs rauszufiltern
+und nebenbei noch den Überblick zu den Projektübergreifenden Themen zu haben.
 <br><br>
 
 ## Hatten Sie das Gefühl, dass Ihr Team vom GitHub-Setup (Projekt-Wiki, Problemdefinition, Kanban) profitiert hat? Warum oder warum nicht?
@@ -44,5 +48,5 @@ Paula: Der GitHub-Setup waren hilfreich, insbesondere der "Issues"-Abschnitt, mi
 <br><br>
 Riccardo:
 <br><br>
-Christopher:
+Christopher: GitHub hat es uns als Team ermöglicht nicht nur parralell am Projekt zu arbeiten, sondern auch noch wichtige Problemstellungen und organisatorische Fragen zu klären
 <br><br>
