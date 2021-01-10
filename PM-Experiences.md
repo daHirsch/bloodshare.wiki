@@ -1,8 +1,8 @@
 ## Wie war deine Erfahrung mit:
 <ul>
-        <li> der Projektmanagementvereinbarungen,</li>
-        <li> dem Umgang mit Dokumentation über GitHub,</li>
-        <li> der Implementierung der tatsächlichen Änderungen für die Website </li>
+    <li> der Projektmanagementvereinbarungen,</li>
+    <li> dem Umgang mit Dokumentation über GitHub,</li>
+    <li> der Implementierung der tatsächlichen Änderungen für die Website </li>
 </ul>
 <br></br>
 
@@ -14,7 +14,7 @@ Markus:
 <br><br>
 Paula: Ich hatte noch keine Erfahrung mit GitHub, aber es war nicht schwer, die grundlegenden Konzepte in einem begrenzten Zeitraum zu erlernen. Ich werde es auch in zukünftigen Gruppenprojekten verwenden.
 <br><br>
-Riccardo:
+Riccardo: Die Team-Arbeit hatte einen Tollen "flow" sowhol als auch unsere Koordination war recht gut eingehalten, insbesondere mit hilfe von Git - welches ich bereits haeufig verwendet habe persoenlich. Die Dokumentierung rund ums Projekt mit Hilfe von Git ist einfach klasse. Die Website zu machen war bei weiten nichts schweres, insbesondere nicht durch die gute Team Koordinierung und klare aufteilung der Aufgaben.
 <br><br>
 Christopher: Die im Projektmanagement festgelegten Pflichten und Aufgaben wurden von uns als Team eingehalten.
 Da ich bereits Erfahrung mit Git und GitHub habe, bin ich mit den meisten der im Projekt verwendeten Features vertraut.
@@ -31,7 +31,7 @@ Markus:
 <br><br>
 Paula: Die Kommunikation über Probleme und die Arbeit in einer Gruppe ist immer die bevorzugte Methode, um ein Gruppenprojekt abzuschließen.
 <br><br>
-Riccardo:
+Riccardo: Das Management von Problemen und Aenderungen wuerde zum Hindernis werden falls es keine gute Kommunikation im Team gaebe. Doch da wir diese hatten, war es im Grunde immer eine Unterstuetzung.
 <br><br>
 Christopher: Das Verwenden von verschiedenen Tags bei den Issues hat mir geholfen, die wichtigsten und relevantesten Daten bezüglich meinem Tätigkeitsbereichs rauszufiltern
 und nebenbei noch den Überblick zu den Projektübergreifenden Themen zu haben.
@@ -46,7 +46,7 @@ Markus:
 <br><br>
 Paula: Der GitHub-Setup waren hilfreich, insbesondere der "Issues"-Abschnitt, mit der wir schnell miteinander über verschiedene Korrekturen, Bugs, Verbesserungen usw. kommunizieren konnten.
 <br><br>
-Riccardo:
+Riccardo: Davon haben wir auf jeden Fall profitiert, da es zur Koordinierung zwischen einander geholfen hat, denn sobald jemand eine Aktion von hoeherer Bedeutung vollbracht hat (z.B. Pull Request), wurden wir darauf per E-Mail sofort benachrichtigt geworden.
 <br><br>
 Christopher: GitHub hat es uns als Team ermöglicht nicht nur parralell am Projekt zu arbeiten, sondern auch noch wichtige Problemstellungen und organisatorische Fragen zu klären
 <br><br>
