@@ -13,7 +13,7 @@ die Mitarbeiter von AKH können mit Hilfe unserer Wep-App die reservierten Termi
 Wir und Das AKH erwarten, dass unsere App die bestehenden Probleme und vor allem das Problem der Blutknappheit am AKH Lösen kann.   
 
 ## Unser Team und die Aufteilung der Aufgaben 
-Christopher Chellakudam :
+Christopher Chellakudam : Mitarbeiter-Dashboard, Laufende Spenden, Anlegen neuer Spenden, Bisherige Spenden
 <br>
 Markus Hirsch : Willkommen-View, Terminauswahl-View, Persönliche-Daten-View
 <br>
