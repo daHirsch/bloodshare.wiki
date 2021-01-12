@@ -44,7 +44,7 @@ Mohamad: Ich glaube git hat uns die Arbeit sehr erleichtert Z.B: mit der kanaban
 <br><br>
 Markus: Das Arbeiten mit der Issue Funktion und der Kanban Tabelle hat mir gut gefallen, da jedes Teammitglied wusste welche Aufgaben bereits erledigt sind und welche noch von wem abgearbeitet werden müssen. Durch das Benutzen der Issue Funktion konnten wir schnellstmöglich über Fehler diskutieren und diese beheben. Durch GIT haben wir uns in vielen Fällen das Benützen von anderen Projektmanagement-Applikationen erspart. 
 <br><br>
-Paula: Der GitHub-Setup waren hilfreich, insbesondere der "Issues"-Abschnitt, mit der wir schnell miteinander über verschiedene Korrekturen, Bugs, Verbesserungen usw. kommunizieren konnten.
+Paula: Der GitHub-Funktionalitäten waren hilfreich, insbesondere der "Issues"-Abschnitt, mit der wir schnell miteinander über verschiedene Korrekturen, Bugs, Verbesserungen usw. kommunizieren konnten.
 <br><br>
 Riccardo: Davon haben wir auf jeden Fall profitiert, da es zur Koordinierung zwischen einander geholfen hat, denn sobald jemand eine Aktion von hoeherer Bedeutung vollbracht hat (z.B. Pull Request), wurden wir darauf per E-Mail sofort benachrichtigt geworden.
 <br><br>
